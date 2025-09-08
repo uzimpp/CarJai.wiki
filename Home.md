@@ -8,6 +8,8 @@ This wiki serves to inform users about:
 * How to use CarJai and its features
 
 ## Project Documents
-This wiki contains project documents for all things related to CarJai
+This wiki contains project documents for all things related to CarJai 
+<br/>
+[Google Docs](https://docs.google.com/document/d/15Ksrd8lXSW8dDfHjVC6TK3z7pqHnQmcZk4V8KA8bbrE/edit?usp=sharing)
 ### Sprint 1
-Presentation: https://youtu.be/G6JoglNrSuo
+[Presentation](https://youtu.be/G6JoglNrSuo)
