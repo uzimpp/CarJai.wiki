@@ -9,3 +9,5 @@ This wiki serves to inform users about:
 
 ## Project Documents
 This wiki contains project documents for all things related to CarJai
+Sprint 1
+Presentation: https://youtu.be/G6JoglNrSuo
