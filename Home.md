@@ -13,4 +13,5 @@ This wiki contains project documents for all things related to CarJai
 [Google Docs](https://docs.google.com/document/d/15Ksrd8lXSW8dDfHjVC6TK3z7pqHnQmcZk4V8KA8bbrE/edit?usp=sharing)
 ### Sprint 1
 [Presentation](https://www.youtube.com/watch?v=ZsRAbaXxTDc)
+### Sprint 2
 [Presentation](https://youtu.be/fSvIIXvaqLI)
